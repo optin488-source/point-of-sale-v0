@@ -1,0 +1,13 @@
+Les données classiques de ventes collectées comprennent généralement des informations 
+transactionnelles et des indicateurs de performance. Cela inclut les volumes de ventes, 
+les revenus générés, les prix des produits, les quantités vendues, ainsi que les remises appliquées. 
+Ces données sont souvent enregistrées par période (quotidienne, hebdomadaire, mensuelle) et segmentées
+ par produit, catégorie, canal de vente ou région géographique. Elles permettent d’analyser les t
+ endances du marché, d’évaluer la performance des produits et d’optimiser la stratégie commerciale.
+
+En complément, d’autres informations sont souvent collectées pour affiner l’analyse,
+ comme le profil des clients (âge, sexe, localisation), le taux de conversion, l
+ e panier moyen, ou encore la fidélité des acheteurs. Des données externes, comme l
+ a concurrence, la saisonnalité et les conditions économiques, 
+ peuvent aussi être intégrées pour affiner les prévisions de ventes et ajuster 
+ les stratégies marketing et commerciales.

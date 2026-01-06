@@ -1,0 +1,79 @@
+les differentes partie a dev et a organiser//
+
+
+    user sesions 
+
+            page de connexions // Auths
+            Page d'accueil // ajt nom du vendeur au top 
+    
+------------------------------------------------------
+    Données TVA     
+        Tva differents selon les different produits 
+           
+            partie 2 
+                nouvelle données entrants 
+        affichage TVA page d accueil
+        affichage TVA page receipts 
+
+
+        prendre bdd produits plus complets
+        script pour ajouter tva automatiquement sur les produits existant 
+
+        ajouter un champs dans app.js au moment de l enregistrement automatique modifiable 
+        ajouter un champ dans la partie add new products . component NewProductForm.js
+
+
+        ajouter TTC/HT tva integrer directement mais a afficher 
+            receipt // chaque card produits
+                    // payment bar  
+                    // receipt.
+               // calculer total ttc //  
+               a afficher dans le dashboard en total de la journée. // 
+
+-Garder une version sans tva added car different selon les endroits. 
+    super important 
+------------------------------------------------------------------------------
+   
+   ENCRYPTION de la données
+-fonctionne sans internet.
+-tester et trouver differentes methodes
+
+   
+   super important
+--------------------------------------------------------------------------
+   
+   Page Receipt 
+   only design done. 
+
+        liste des ventes par ligne // clique details et etiquettes.
+        generer ticket // print button.
+        ajt le path de la donnée a ce qui a ete fait.
+        donnée par jour a afficher.  
+
+--------------------------------------------------------------------  
+    Page accueil
+        raccourci produits 
+
+    Page Dashboard 
+    filtre par session 
+    page sales a ameliorer avec json 
+
+
+    -----------------------------------
+        connexion imprimante thermal
+         carte bleu connexion terminaux 
+   -tiroir caisse juste un courant electrique.
+
+    page product gestions des prix 
+    page etiquette produit
+    mise en ligne des dashboard 
+    restaurer les données debut de mois
+    connexion a des terminaux de paiements. 
+    selection hardware et materiel safe. pc non professionel. 
+
+   -- licence et ventes. --
+
+
+
+
+    -----------------------------------------

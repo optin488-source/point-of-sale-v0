@@ -1,0 +1,172 @@
+/* src/components/Navigation/TabNavigation.css */
+
+.tab-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 0 24px;
+  min-height: 64px;
+}
+
+.tabs-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #64748b;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  position: relative;
+  min-height: 48px;
+  white-space: nowrap;
+}
+
+.tab:hover:not(.disabled) {
+  background: #f8fafc;
+  color: #334155;
+  transform: translateY(-1px);
+}
+
+.tab.active {
+  color: #3b82f6;
+  background: #eff6ff;
+  font-weight: 600;
+}
+
+.tab.disabled {
+  color: #cbd5e0;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.tab.disabled:hover {
+  background: none;
+  transform: none;
+}
+
+.tab-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.tab-label {
+  font-size: 15px;
+  letter-spacing: 0.025em;
+}
+
+.tab-lock {
+  width: 14px;
+  height: 14px;
+  opacity: 0.6;
+  margin-left: 4px;
+}
+
+.tab-indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+  border-radius: 2px 2px 0 0;
+  animation: slideIn 0.2s ease-out;
+}
+
+@keyframes slideIn {
+  0% {
+    width: 0%;
+    opacity: 0;
+  }
+  100% {
+    width: 80%;
+    opacity: 1;
+  }
+}
+
+.role-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.role-label {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.role-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid;
+}
+
+.role-guest {
+  background: #fef7ff;
+  color: #a855f7;
+  border-color: #e9d5ff;
+}
+
+.role-user {
+  background: #eff6ff;
+  color: #2563eb;
+  border-color: #bfdbfe;
+}
+
+.role-admin {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+/* Mobile responsive 
+@media (max-width: 768px) {
+  .tab-navigation {
+    padding: 0 16px;
+    min-height: 56px;
+  }
+  
+  .tabs-container {
+    gap: 2px;
+  }
+  
+  .tab {
+    padding: 10px 16px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+  
+  .tab-label {
+    font-size: 14px;
+  }
+  
+  .tab-icon {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .role-indicator {
+    font-size: 12px;
+  }
+  
+  */

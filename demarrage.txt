@@ -1,0 +1,78 @@
+installation nodejs 
+
+basic point of sale system using react and nodejs 
+
+usage : analysing products/sales of a shop. 
+	learning, make it better.
+	have fun.
+
+
+chmod 
+
+
+1. `chmod +x your_script.sh` – makes the script executable.
+    
+2. `./your_script.sh` – runs the script.
+
+chmod +x ./foodfact.sh
+------------------------
+
+installation 
+
+/server folder npm install
+/pos npm instahll 
+chmod +x ./foodfact.sh
+/pos npm start 
+
+
+
+------------------------------------------------
+
+1. Open **Terminal**.
+    
+2. Navigate to the folder where your `.sh` file is located:
+    
+    bash
+    
+    CopierModifier
+    
+    `cd /path/to/your/file`
+    
+3. Run the command above (replacing `your_script.sh` with your filename).
+    
+
+Let me know if your script needs admin privileges (I can show how to run it with `sudo`).
+
+Voici la liste complète des commandes pour installer Node.js correctement sur un nouveau PC sous Ubuntu, en suivant les meilleures pratiques :
+
+Installation de Node.js sur Ubuntu (via NodeSource)
+1. Mise à jour du système
+bash
+Copier
+Modifier
+sudo apt update
+sudo apt upgrade -y
+2.  Installation de curl (si non installé)
+bash
+Copier
+Modifier
+sudo apt install curl -y
+3.  Installat ion de Node.js via NodeSource (version LTS)
+bash
+Copier
+Modifier
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install nodejs -y
+4.Vérification de l'ins tallation
+bash
+Copier
+Modifier
+node --version
+npm --version
+5.(Optionnel)Installation des outils de développement pour compiler certains packages npm
+bash
+Copier
+Modifier
+sudo apt install build-essential -y
+
+

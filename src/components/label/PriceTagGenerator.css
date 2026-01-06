@@ -1,0 +1,313 @@
+/* ThermalLabelGenerator.css - 72x200mm thermal roll printer */
+
+/* Apple-style minimalist price tag for 72x200mm paper */
+
+.price-tag-generator {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0;
+  font-family: 'SF Pro Display', 'Arial', sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Controls Section */
+.controls {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.controls h1 {
+  margin: 0 0 20px 0;
+  color: #333;
+  text-align: center;
+}
+
+.product-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.product-selector label {
+  font-weight: bold;
+  color: #555;
+}
+
+.product-selector select {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+}
+
+.product-selector select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Thermal Label Container */
+.price-tag-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Main label box - scaled for screen, matches 72x200mm for print */
+.price-tag {
+  width: 480px;    /* 72mm * ~6.7 for screen visibility */
+  min-height: 1330px; /* 200mm * ~6.7 for screen visibility */
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 32px;
+  font-size: 18px;
+  color: #222;
+  margin: 0 auto;
+}
+
+.tag-header {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.store-name {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.category {
+  font-size: 18px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.product-info {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.brand {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.product-name {
+  font-size: 28px;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.price-section {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.regular-price {
+  font-size: 48px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.discount-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.original-price {
+  font-size: 22px;
+  color: #aaa;
+  text-decoration: line-through;
+  margin-bottom: 4px;
+}
+
+.current-price {
+  font-size: 42px;
+  font-weight: 700;
+  color: #d32f2f;
+  margin-bottom: 4px;
+}
+
+.savings {
+  font-size: 18px;
+  background: #ff4444;
+  color: white;
+  padding: 4px 16px;
+  border-radius: 12px;
+  margin-top: 4px;
+}
+
+.unit {
+  font-size: 18px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.barcode-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.barcode {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  height: 48px;
+  margin-bottom: 8px;
+}
+
+.bar {
+  background: #222;
+  margin: 0 1px;
+}
+
+.bar.thick {
+  width: 5px;
+  height: 44px;
+}
+
+.bar.thin {
+  width: 2px;
+  height: 34px;
+}
+
+.barcode-number {
+  font-size: 18px;
+  font-family: 'SF Mono', 'Courier New', monospace;
+  letter-spacing: 2px;
+  color: #444;
+}
+
+.tag-footer {
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  color: #aaa;
+  margin-top: 16px;
+}
+
+.product-id {
+  font-size: 16px;
+  color: #bbb;
+  margin-top: 4px;
+}
+
+/* Scale indicator */
+.scale-indicator {
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Actions */
+.actions {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.print-button {
+  background: #007aff;
+  color: white;
+  border: none;
+  padding: 16px 48px;
+  border-radius: 12px;
+  font-size: 21px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,122,255,0.10);
+  transition: background 0.2s;
+}
+
+.print-button:hover {
+  background: #005bb5;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .price-tag {
+    width: 98vw;
+    min-height: 600px;
+    padding: 18px 8px;
+    font-size: 15px;
+  }
+  .store-name { font-size: 22px; }
+  .product-name { font-size: 18px; }
+  .regular-price, .current-price { font-size: 28px; }
+}
+
+/* Print Styles for 72x200mm Thermal Printer */
+@media print {
+  .price-tag-generator {
+    background: white;
+  }
+  .controls,
+  .actions,
+  .scale-indicator {
+    display: none;
+  }
+  .price-tag-container {
+    margin: 0;
+  }
+  .price-tag {
+    width: 200mm !important;
+    height: 72mm !important;
+    font-size: 7mm !important;
+    border: 0.5pt solid #000;
+    box-shadow: none;
+    page-break-inside: avoid;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .store-name { font-size: 18mm !important; }
+  .category { font-size: 7mm !important; }
+  .brand { font-size: 7mm !important; }
+  .product-name { font-size: 12mm !important; }
+  .regular-price { font-size: 20mm !important; }
+  .current-price { font-size: 18mm !important; }
+  .original-price { font-size: 7mm !important; }
+  .savings { font-size: 6mm !important; }
+  .unit { font-size: 6mm !important; }
+  .barcode-number { font-size: 7mm !important; }
+  .product-id { font-size: 6mm !important; }
+  .bar.thick {
+    width: 1.5mm !important;
+    height: 40mm !important;
+  }
+  .bar.thin {
+    width: 0.7mm !important;
+    height: 32mm !important;
+  }
+  @page {
+    size: 200mm 72mm;
+    margin: 0;
+  }
+}

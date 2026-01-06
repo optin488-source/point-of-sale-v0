@@ -1,0 +1,27 @@
+Intelligence du Système:
+
+Détection de Tendances: Identifie si un produit devient plus/moins populaire
+Patterns Temporels: Trouve les meilleurs jours/heures de vente
+Gestion des Risques: Ajuste le stock selon la volatilité des ventes
+Optimisation ROI: Priorise les produits les plus rentables
+
+
+
+
+---------------------
+
+gestion des stock en fonction du nb de ventes et la date de ventes 
+aussi en fonction du (catalogue,products database.)
+
+meilleur display product database 
+
+appareil pour afficheur serveur pour afficheur. 
+
+connexion tiroir caisse et imprimante sur linux 
+
+ticket z,x,
+
+
+-----------------------------
+
+
